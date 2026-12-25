@@ -1,0 +1,11 @@
+.cache/
+live/
+rendered/
+imported/
+replay/
+refreshed/
+*.tmp
+*.test
+/crawler
+/charts
+.DS_Store
