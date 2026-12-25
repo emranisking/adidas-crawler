@@ -1,0 +1,23 @@
+{
+  "sizes_in_stock": 1015,
+  "sizes_out_of_stock": 478,
+  "products": 200,
+  "products_with_measurements": 200,
+  "products_with_chest_and_back": 200,
+  "size_rows": 1493,
+  "sizes_with_both_chest_and_back": 1470,
+  "sizes_with_explicit_stock": 1493,
+  "sizes_with_adidas_jp_stock": 0,
+  "products_with_images": 200,
+  "products_with_description": 200,
+  "products_with_special_functions": 54,
+  "products_with_sense_of_size": 0,
+  "products_with_keywords": 200,
+  "products_with_aggregate_rating": 135,
+  "products_with_recommendation_percent": 0,
+  "products_with_rating_criteria": 0,
+  "adidas_jp_review_rows": 0,
+  "supplemental_review_rows": 40,
+  "coordinated_product_rows": 0,
+  "products_with_supplemental_source": 200
+}
